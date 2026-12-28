@@ -15,7 +15,7 @@
     "@emotion/react": "^11.14.0",
     "@tanstack/react-router": "^1.170.45",
     "@tanstack/react-start": "^1.170.1",
-    "nitro": "^3.0.260903-beta",
+    "nitro": "^3.0.26122300",
     "react": "^19.2.1",
     "react-dom": "^19.3.0",
     "react-icons": "^5.6.0"
